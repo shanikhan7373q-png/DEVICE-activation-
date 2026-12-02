@@ -11,10 +11,10 @@
         "expirydate": "15-06-2025",
         "Allowoffline": false
     },
-{
+    {
         "device_id": "d01040b5c5918068",
-        "key": "trailsk67890",
+        "key": "trailshani0",
         "expirydate": "04-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true 
     }
 
